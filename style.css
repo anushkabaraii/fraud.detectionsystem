@@ -1,0 +1,114 @@
+body{
+font-family: Arial;
+background:#f4f6fb;
+margin:0;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+/* Title */
+
+.main-title{
+text-align:center;
+margin-top:30px;
+}
+
+/* Container */
+
+.container{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Card */
+
+.transaction-card{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+width:350px;
+text-align:center;
+}
+
+/* Form */
+
+.transaction-form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.transaction-form input{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.transaction-form button{
+padding:12px;
+background:#1e3a8a;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.transaction-form button:hover{
+background:#162d6b;
+}
+
+/* Dashboard Cards */
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.charts{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:20px;
+width:80%;
+}
+
+/* Table */
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:10px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+/* Status */
+
+.safe{
+color:green;
+font-weight:bold;
+}
+
+.fraud{
+color:red;
+font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+background:#1e3a8a;
+color:white;
+text-align:center;
+padding:15px;
+font-size:14px;
+}

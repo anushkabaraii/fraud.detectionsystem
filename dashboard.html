@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Fraud Detection Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1 class="main-title">Fraud Detection Dashboard</h1>
+
+<div class="container">
+
+<!-- Statistic Cards -->
+
+<div class="stats">
+
+<div class="card">
+<h3>Total Transactions</h3>
+<p id="totalTransactions">0</p>
+</div>
+
+<div class="card">
+<h3>Fraud Transactions</h3>
+<p id="fraudTransactions">0</p>
+</div>
+
+<div class="card">
+<h3>Normal Transactions</h3>
+<p id="normalTransactions">0</p>
+</div>
+
+<div class="card">
+<h3>Model Accuracy</h3>
+<p>99%</p>
+</div>
+
+</div>
+
+
+<div class="charts">
+
+<div class="card chart-card">
+
+<h3>Fraud vs Normal Transactions</h3>
+
+<canvas id="fraudChart"></canvas>
+
+</div>
+
+
+<div class="card table-card">
+
+<h3>Recent Transactions</h3>
+
+<table id="transactionTable">
+
+<tr>
+<th>Amount</th>
+<th>Time</th>
+<th>Status</th>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+
+<footer>
+<p>Fraud Detection System</p>
+<p>Developed by Anushka Barai | CS24D004</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
